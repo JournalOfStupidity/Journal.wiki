@@ -1,7 +1,7 @@
 # Life Goals
 Get jacked, ripped, swole and lit. :muscle:
 # Status updates
-[2018-May-10](https://github.com/JournalOfStupidity/Journal/wiki/2018-05-10)
+[2018-May-10](https://github.com/JournalOfStupidity/Journal/wiki/2018-May-10)
 <br>[2018-Apr-30](https://github.com/JournalOfStupidity/Journal/wiki/2018-Apr-30)
 <br>[2018-Apr-29](https://github.com/JournalOfStupidity/Journal/wiki/2018-Apr-29)
 # Dafuq is this?
